@@ -34,7 +34,10 @@ export function Section({
     variant === "navy" ? "text-brand-cream/75" : "text-brand-navy/70";
 
   return (
-    <section id={id} className={`relative py-16 sm:py-24 ${bg} ${className}`}>
+    <section
+      id={id}
+      className={`relative py-16 sm:py-24 ${bg} ${id ? "scroll-mt-24 sm:scroll-mt-28" : ""} ${className}`}
+    >
       <div className="mx-auto max-w-6xl px-4">
         {variant === "elevated" ? <div className="section-divider mb-12 max-w-xs" aria-hidden /> : null}
         {eyebrow ? (

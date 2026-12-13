@@ -196,3 +196,113 @@
     transparent
   );
 }
+
+.dm-agent-fab {
+  position: fixed;
+  z-index: 50;
+  right: 1rem;
+  bottom: 1rem;
+  padding: 0.75rem 1.1rem;
+  border-radius: 999px;
+  border: none;
+  font-weight: 600;
+  font-size: 0.9rem;
+  cursor: pointer;
+  color: white;
+  background: linear-gradient(135deg, var(--color-teal), var(--color-navy));
+  box-shadow: 0 12px 28px color-mix(in srgb, var(--color-navy) 35%, transparent);
+}
+
+.dm-agent-panel {
+  position: fixed;
+  z-index: 51;
+  right: 1rem;
+  bottom: 4.25rem;
+  width: min(22rem, calc(100vw - 2rem));
+  max-height: min(28rem, 70vh);
+  display: flex;
+  flex-direction: column;
+  border-radius: 1rem;
+  background: white;
+  border: 1px solid color-mix(in srgb, var(--color-navy) 12%, transparent);
+  box-shadow: 0 24px 48px -20px color-mix(in srgb, var(--color-navy) 50%, transparent);
+}
+
+.dm-agent-head {
+  padding: 0.85rem 1rem;
+  border-bottom: 1px solid var(--color-cream-dark);
+}
+.dm-agent-head h2 {
+  margin: 0;
+  font-size: 1rem;
+  color: var(--color-navy);
+}
+.dm-agent-meta {
+  margin: 0.25rem 0 0;
+  font-size: 0.75rem;
+  color: color-mix(in srgb, var(--color-ink) 70%, transparent);
+}
+
+.dm-agent-thread {
+  flex: 1;
+  overflow-y: auto;
+  padding: 0.75rem 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  font-size: 0.875rem;
+  line-height: 1.45;
+}
+.dm-agent-user {
+  align-self: flex-end;
+  margin: 0;
+  max-width: 90%;
+  padding: 0.5rem 0.65rem;
+  border-radius: 0.75rem 0.75rem 0.2rem 0.75rem;
+  background: color-mix(in srgb, var(--color-teal) 18%, white);
+}
+.dm-agent-bot {
+  align-self: flex-start;
+  margin: 0;
+  max-width: 92%;
+  padding: 0.5rem 0.65rem;
+  border-radius: 0.75rem 0.75rem 0.75rem 0.2rem;
+  background: var(--color-cream);
+}
+
+.dm-agent-form {
+  display: flex;
+  gap: 0.35rem;
+  padding: 0.65rem;
+  border-top: 1px solid var(--color-cream-dark);
+}
+.dm-agent-form input {
+  flex: 1;
+  border: 1px solid var(--color-cream-dark);
+  border-radius: 0.5rem;
+  padding: 0.45rem 0.55rem;
+  font-size: 0.85rem;
+}
+.dm-agent-form button {
+  border: none;
+  border-radius: 0.5rem;
+  padding: 0.45rem 0.75rem;
+  font-weight: 600;
+  font-size: 0.8rem;
+  background: var(--color-navy);
+  color: white;
+  cursor: pointer;
+}
+.dm-agent-form button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.dm-agent-wa {
+  display: block;
+  text-align: center;
+  padding: 0.55rem 0.75rem 0.85rem;
+  font-size: 0.78rem;
+  color: var(--color-teal);
+  text-decoration: underline;
+}

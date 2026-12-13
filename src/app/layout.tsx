@@ -3,6 +3,7 @@ import "./globals.css";
 import { siteUrl } from "@/data/site";
 import { absoluteUrl } from "@/lib/paths";
 import { medicalBusinessJsonLd, physicianJsonLd } from "@/lib/jsonld";
+import { AssistantWidget } from "@/components/AssistantWidget";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl()),
@@ -41,6 +42,7 @@ export default function RootLayout({
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
         />
         {children}
+        <AssistantWidget />
       </body>
     </html>
   );

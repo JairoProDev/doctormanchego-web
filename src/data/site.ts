@@ -13,7 +13,7 @@ export const site = {
   entranceNote:
     "Entrada por el Centro Médico Vithamed: suba en ascensor al segundo piso. No es la inmobiliaria del tercer piso.",
   email: "drvictormanchego@gmail.com",
-  emailConsultorio: "drmancehgoconsultorio@gmail.com",
+  emailConsultorio: "drmanchegoconsultorio@gmail.com",
   phoneDisplay: "939 247 994",
   phoneLegacyDisplay: "984 555 531",
   phoneWhatsapp: "51939247994",
