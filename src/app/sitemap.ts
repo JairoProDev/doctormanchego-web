@@ -1,5 +1,6 @@
 import type { MetadataRoute } from "next";
 import { getAllLandingSlugs } from "@/data/landings";
+import { publicationsCatalog } from "@/data/publications";
 import { services } from "@/data/services";
 import { siteUrl } from "@/data/site";
 
@@ -37,6 +38,15 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: new Date(),
       changeFrequency: "monthly",
       priority: 0.6,
+    });
+  }
+
+  for (const publication of publicationsCatalog.items) {
+    entries.push({
+      url: `${base}/publicaciones/${publication.slug}`,
+      lastModified: new Date(publication.publicadaEn),
+      changeFrequency: "yearly",
+      priority: publication.destacado ? 0.7 : 0.55,
     });
   }
 

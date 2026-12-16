@@ -4,9 +4,9 @@ import Link from "next/link";
 import { PageHero } from "@/components/PageHero";
 import { Section } from "@/components/Section";
 import { Reveal } from "@/components/motion/Reveal";
-import { PublicationList } from "@/components/PublicationList";
+import { PublicationCard } from "@/components/publications/PublicationCard";
 import { credentials } from "@/data/credentials";
-import { academicPublications } from "@/data/publications";
+import { academicPublications, magazines } from "@/data/publications";
 import { site } from "@/data/site";
 import { publicPath } from "@/lib/paths";
 
@@ -46,13 +46,19 @@ export default function TrayectoriaPage() {
 
       <Section variant="soft" eyebrow="Investigación" title="Publicaciones destacadas">
         <p className="mb-6 max-w-2xl text-sm leading-relaxed text-brand-navy/75">
-          Artículos en Revista Peruana de Medicina Integrativa, tesis doctoral (UNSA) y notas de
-          divulgación. Listado completo con enlaces a ORCID y Google Académico.
+          Artículos en Revista Peruana de Medicina Integrativa y Acta Médica Peruana, tesis doctoral
+          (UNSA) y {magazines().length} ediciones de Acta Médica de Puno bajo su dirección.
         </p>
-        <PublicationList items={academicPublications().slice(0, 4)} compact />
+        <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+          {academicPublications()
+            .slice(0, 3)
+            .map((p) => (
+              <PublicationCard key={p.id} publication={p} compact />
+            ))}
+        </div>
         <p className="mt-8">
           <Link href="/publicaciones" className="text-sm font-semibold text-brand-teal hover:underline">
-            Ver todas las publicaciones →
+            Ver toda la biblioteca, con PDF y citas →
           </Link>
         </p>
       </Section>
