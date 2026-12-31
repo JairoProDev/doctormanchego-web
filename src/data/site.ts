@@ -23,7 +23,7 @@ export const site = {
     "https://www.google.com/maps?q=Centro+M%C3%A9dico+Vithamed+Av+T%C3%BApac+Amaru+Wanchaq+Cusco&output=embed",
   mapsLink:
     "https://www.google.com/maps/search/?api=1&query=Centro+M%C3%A9dico+Vithamed+Av+T%C3%BApac+Amaru+Wanchaq+Cusco",
-  yearsPractice: 25,
+  yearsPractice: 26,
   orcid: "https://orcid.org/0000-0002-1145-8928",
   googleScholarSearch:
     "https://scholar.google.com/scholar?q=Jose+Victor+Manchego+Enriquez",

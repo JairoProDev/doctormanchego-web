@@ -75,7 +75,7 @@ export const landings: LandingConfig[] = [
         a: "El consultorio contempla varios tipos de ecografía. Al agendar se define si corresponde en este local.",
       },
     ],
-    proofLine: "Médico radiólogo y de familia · 25 años de ejercicio · Consultorio en Av. Túpac Amaru D2A",
+    proofLine: "Médico radiólogo y de familia · 26 años de ejercicio · Consultorio en Av. Túpac Amaru D2A",
     relatedServiceSlug: "ecografia",
   },
   {

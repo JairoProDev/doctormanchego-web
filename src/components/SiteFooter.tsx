@@ -61,6 +61,11 @@ export function SiteFooter() {
               </Link>
             </li>
             <li>
+              <Link href="/avance" className="hover:underline">
+                Avance del consultorio
+              </Link>
+            </li>
+            <li>
               <a
                 href={buscadisProfileUrl}
                 target="_blank"
